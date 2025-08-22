@@ -1,0 +1,11 @@
+// build.gradle (module) snippet
+android {
+    compileSdkVersion 34
+    defaultConfig {
+        minSdkVersion 24
+        targetSdkVersion 34
+    }
+}
+dependencies {
+    // no external deps
+}
